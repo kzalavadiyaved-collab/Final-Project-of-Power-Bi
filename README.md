@@ -20,31 +20,36 @@ This dashboard helps users explore student performance across subjects, classes,
 
 The landing page introduces the project and provides navigation to the report sections.
 
-![Home Page](screenshots/01-home-page.png)
+<img width="1340" height="751" alt="image" src="https://github.com/user-attachments/assets/382830be-6ad2-43a5-886d-b0e71fabd503" />
+
 
 ### 2. Student Performance Dashboard
 
 The main dashboard presents KPI cards, academic performance charts, and behavioral insights.
 
-![Student Performance Dashboard](screenshots/02-student-performance-dashboard.png)
+<img width="1354" height="753" alt="image" src="https://github.com/user-attachments/assets/64da5cae-6a1b-4a0c-a7d5-abd4a23d739a" />
+
 
 ### 3. Student Performance Explorer
 
 The explorer displays detailed student records with slicers and conditional formatting to highlight score differences.
 
-![Student Performance Explorer](screenshots/03-student-performance-explorer.png)
+<img width="1351" height="755" alt="image" src="https://github.com/user-attachments/assets/0a14cc20-41b7-4caa-b75a-b5801dcbb7f9" />
+
 
 ### 4. Student Performance Drillthrough
 
 The drillthrough page provides a closer look at student-level records, including subject, score, exam type, and term.
 
-![Student Performance Drillthrough](screenshots/04-student-performance-drillthrough.png)
+<img width="1241" height="518" alt="image" src="https://github.com/user-attachments/assets/c1c91291-c1f6-48f7-83d4-ebbc4474cea7" />
+
 
 ### 5. Report Tooltip
 
 The report tooltip provides additional context when a user hovers over a visual.
 
-![Report Tooltip](screenshots/05-report-tooltip.png)
+<img width="1359" height="743" alt="image" src="https://github.com/user-attachments/assets/bf637e74-41d0-4476-8c18-e142aaeb1853" />
+
 
 ## 📊 Key Metrics
 
